@@ -1,0 +1,22 @@
+Übersicht der Änderungen vom 27.11.2026 – Prüfsummen und Größen
+ÄNDERUNGEN ÜBERNEHMEN: Öffentliche Schlüssel für Straße 5 und Büro-Server gültig
+Fehler: Die Datei "/srv/Bilder/Urlaub-Österreich/Grüße.jpg" konnte nicht geöffnet werden.
+root@pve:~# zfs list -o name,used,avail rpool/data | grep -v "^NAME" | awk '{print $1, $2}'
+admin@nas:~$ for f in *.log; do gzip -9 "$f" && echo "ok: ${f%.log}"; done 2>&1 | tee -a ~/sicherung.txt
+[root@server01 /]# find /var/log -name '*.gz' -mtime +30 -exec rm -f {} \; ; echo $?
+S/N: 5S05-O0OB-8Z2Z-1I1L  Asset Tag: SN0058B2  UUID: 0f5e3a1c-90bd-4c2e-8f05-5a0c1d2e3f40
+BIOS Version 2.05.1275  Build Date 08/15/2024  Boot Option #1 [UEFI OS (P1: Samsung SSD 980 1TB)]
+Größe  Benutzt  Verfügbar  Verw%  Eingehängt auf     Datei oder Verzeichnis nicht gefunden
+Möchten Sie fortfahren? [J/n] j   Lösche alte Kernel-Pakete ... Fertig.
+sudo systemctl restart nginx && journalctl -u nginx -n 50 --no-pager | grep -iE 'error|warn'
+export PATH="$HOME/bin:$PATH"; echo "${BACKUP_DIR:-/mnt/backup}" >> /etc/environment
+curl -s 'https://api.example.org/v2/items?id=1024&format=json' | jq '.items[] | {name, id}'
+x=`hostname -f`; printf '%s\t%d\n' "$x" 42; [ -z "$1" ] && { echo 'Aufruf: $0 <Ziel>' >&2; exit 2; }
+*/5 * * * * backup /usr/bin/flock -n /tmp/sicherung.lock /usr/local/bin/sicherung.sh >/dev/null 2>&1
+Zugriff verweigert (publickey,password).  [sudo] Passwort für admin:  Authentifizierung fehlgeschlagen
+Die Überprüfung der Prüfsumme ergab: 3f7a9c0e5b1d2f8a  OK   Änderung übernommen um 21:43:10
+OFFEN: ÖLWECHSEL, ÄRZTE, ÜBERWEISUNG, STRASSE, GRÜSSE, MÄRZ, SCHLÜSSEL, BÄCKEREI, FÖHN
+Offen: Ölwechsel, Ärzte, Überweisung, Straße, Grüße, März, Schlüssel, Bäckerei, Föhn
+OK  ANDERE  OBEN  UNTEN  ABBRUCH  OPTION  USB  BOOT  AUTO  ORDNER  UMLAUT  BASIS
+0123456789 O0O0 S5S5 B8B8 Z2Z2 l1I| ?7 0x00FF 0O0O-5S5S  SDA5 BOOT0 SRV05 OS10
+Kernel: 6.17.2-1-pve  Uptime: 3 days, 4:12  Load: 0.52 0.41 0.38  Speicher: 31,2 GiB / 62,8 GiB
